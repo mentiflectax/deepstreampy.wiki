@@ -21,13 +21,14 @@ Follow the instructions [here](https://deepstreamhub.com/open-source/install/ubu
 
 Make sure that authentication is enabled (the `/etc/deepstream/config.yml` file contains the section below).
 
-`auth:`
-  `type: file`
-  `options:`
-    `path: ./users.yml # Path to the user file. Can be json, js or yml`
-    `hash: 'md5' # the name of a HMAC digest algorithm`
-    `iterations: 100 # the number of times the algorithm should be applied`
-    `keyLength: 32 # the length of the resulting key`
+    auth:
+      type: file
+      options:
+        path: ./users.yml # Path to the user file. Can be json, js or yml
+        hash: 'md5' # the name of a HMAC digest algorithm
+        iterations: 100 # the number of times the algorithm should be applied
+        keyLength: 32 # the length of the resulting key
+
 
 # Installing DeepStream via NPM
 
