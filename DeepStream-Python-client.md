@@ -1,1 +1,2 @@
 * [How to set up DeepStream under Windows](https://github.com/dpisarenko/deepstreampy/wiki/How-to-set-up-DeepStream-under-Windows)
+* [How to run JavaScript sample files](https://github.com/dpisarenko/deepstreampy/wiki/How-to-run-JavaScript-sample-files)
