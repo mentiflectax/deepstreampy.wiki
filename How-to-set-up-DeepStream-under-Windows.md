@@ -52,9 +52,15 @@ Create a directory `npmInst/config`. Extract the source archive you downloaded i
 
 ## Step 4: Create a startup script
 
-  const DeepstreamServer = require('deepstream.io')
-  const C = DeepstreamServer.constants
-  const server = new DeepstreamServer("C:/usr/dp/ref/2018_04_24_deepStream/npmInst/conf/config.yml")
-  server.start()
+Create a file `npmInst/start.js` and put the following code into it:
+
+    const DeepstreamServer = require('deepstream.io')
+    const C = DeepstreamServer.constants
+    const server = new DeepstreamServer("C:/usr/dp/ref/2018_04_24_deepStream/npmInst/conf/config.yml")
+    server.start()
 
 Replace `C:/usr/dp/ref/2018_04_24_deepStream/npmInst/conf/config.yml` by the location of your config file (from step 3).
+
+## Step 5: Launch the server
+
+Run `node start.js` inside `npmInst` directory.
