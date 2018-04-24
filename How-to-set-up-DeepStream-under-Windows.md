@@ -32,4 +32,20 @@ Make sure that authentication is enabled (the `/etc/deepstream/config.yml` file 
 
 # Installing DeepStream via NPM
 
-TODO
+I assume that NPM is installed on your machine.
+
+## Step 1: Download DeepStream source
+
+Download one of the source archives from the [Releases](https://github.com/deepstreamIO/deepstream.io/releases) page.
+
+## Step 2: Install DeepStream
+
+Create a new directory (e. g. `npmInst`) and run `npm install deepstream.io` there.
+
+## Step 3: Copy config files
+
+Create a directory `npmInst/config`. Extract the source archive you downloaded in step 1 and put the contents of the `conf` directory there. At thend, the `npmInst/config` directory should contain 3 files:
+
+1. `config.yml`
+1. `permissions.yml`
+1. `users.yml`
