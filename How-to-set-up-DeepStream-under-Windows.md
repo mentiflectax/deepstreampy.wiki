@@ -5,7 +5,7 @@ There are four ways to install the DeepStream server under Windows:
 3. As a Docker image
 4. Using a Windows binary (after [this issue](https://github.com/deepstreamIO/deepstream.io/issues/893)) has been fixed
 
-I couldn't use the last option. The Docker way is described on [DeepStream homepage](https://deepstreamhub.com/open-source/install/docker-image/).
+I couldn't use the last option. The Docker way is described on [DeepStream homepage](https://deepstreamhub.com/open-source/install/docker-image/). Options 1 and 2 are described in detail below.
 
 # Installing DeepStream in Ubuntu Bash
 
