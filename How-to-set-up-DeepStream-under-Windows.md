@@ -40,7 +40,7 @@ Download one of the source archives from the [Releases](https://github.com/deeps
 
 ## Step 2: Install DeepStream
 
-Create a new directory (e. g. `npmInst`) and run `npm install deepstream.io` there.
+Create a new directory (e. g. `npmInst`) and run `npm install deepstream.io` there (as explained in the [official documentation](https://deepstreamhub.com/open-source/install/npm/)).
 
 ## Step 3: Copy config files
 
