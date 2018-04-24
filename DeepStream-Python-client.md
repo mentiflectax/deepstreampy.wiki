@@ -1,0 +1,1 @@
+* [How to set up DeepStream under Windows](https://github.com/dpisarenko/deepstreampy/wiki/How-to-set-up-DeepStream-under-Windows)

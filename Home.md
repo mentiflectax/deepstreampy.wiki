@@ -1,2 +1,0 @@
-# DeepStream Python client
-
